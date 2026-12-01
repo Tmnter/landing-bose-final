@@ -1,8 +1,8 @@
 # Лабораторна робота №10 — Bose
 
-Номер у списку: **15**. Варіант: **3**, BEM + каскадні шари `@layer`.
+Варіант: **3**, BEM + каскадні шари `@layer`.
 
-- [Демо — GitHub Pages](https://hlavachuk.github.io/landing-bose/)
+- [Демо — GitHub Pages](https://tmnter.github.io/landing-bose-final/)
 - [Макет Figma — v2 Bose](https://www.figma.com/design/xIVUXiPZ3hdpEFiIC0qbTL/BOSE-New-Version?node-id=6703-88)
 - [Вимоги лабораторної](https://github.com/Computer-Science-Department-ChNU/web-technologies/blob/main/html-css/labs/lab-10/lab-10.adoc)
 
@@ -123,7 +123,7 @@ BEM: `block`, `block__element`, `block--modifier`. Відступи між бл�
 
 ## Завдання 7. Публікація
 
-[Сайт](https://hlavachuk.github.io/landing-bose/) публікується GitHub Actions із гілки `main`. Збірка використовує production base `/landing-bose/`; локальний сервер працює від `/`.
+[Сайт](https://tmnter.github.io/landing-bose-final/) публікується GitHub Actions із гілки `main`. Збірка використовує production base `/landing-bose/`; локальний сервер працює від `/`.
 
 ## SCSS: що показати на захисті
 
