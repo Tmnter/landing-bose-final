@@ -1,6 +1,6 @@
 # Лабораторна робота №10 — Bose
 
-Номер у списку: **6**. Варіант: **3**, BEM + каскадні шари `@layer`.
+Номер у списку: **15**. Варіант: **3**, BEM + каскадні шари `@layer`.
 
 - [Демо — GitHub Pages](https://hlavachuk.github.io/landing-bose/)
 - [Макет Figma — v2 Bose](https://www.figma.com/design/xIVUXiPZ3hdpEFiIC0qbTL/BOSE-New-Version?node-id=6703-88)
@@ -44,6 +44,8 @@ npm run images
 | Радіуси кнопки / поля / textarea | 40 / 40 / 16 px                                          |
 | Брейкпоінти                      | 744 / 1260 px                                            |
 
+Декомпозиція: `page`, `header`, `hero`, `menu`, `nav`, `recommended`, `product-card`, `categories`, `category`, `benefits`, `contacts`, `contact-form`, `field`, `button`, `section-title`, `footer`.
+
 ## Завдання 2. Архітектура стилів
 
 ```text
@@ -60,8 +62,6 @@ src/styles/
 Порядок оголошено один раз: `reset, base, layout, components, utilities`. `sass:meta.load-css()` підключає partial-и після цього оголошення, оскільки Sass вимагає розташовувати `@use` до правил CSS. Усі правила знаходяться всередині шарів.
 
 BEM: `block`, `block__element`, `block--modifier`. Відступи між блоками задає батьківський блок через мікси, наприклад `product-card recommended__item`. Немає ID-селекторів, `!important` і вкладеності понад три рівні.
-
-Декомпозиція: `page`, `header`, `hero`, `menu`, `nav`, `recommended`, `product-card`, `categories`, `category`, `benefits`, `contacts`, `contact-form`, `field`, `button`, `section-title`, `footer`.
 
 Приклад пріоритету шарів: `.contact-form .field__label` задає автоматичні розміри у `components`, а менш специфічний `.visually-hidden` у `utilities` перевизначає їх до 1 × 1 px. Підпис залишається доступним скринридеру.
 
@@ -101,15 +101,14 @@ BEM: `block`, `block__element`, `block--modifier`. Відступи між бл�
 
 - `npm run lint` — без помилок Stylelint і Prettier.
 - `npm run build` — успішно; CSS мініфіковано, власних скриптів у HTML немає.
-- Husky перевірено навмисною помилкою: коміт з ID-селектором та `!important` заблокований. [Журнал](docs/checks/pre-commit.txt).
+- Husky перевірено навмисною помилкою: коміт з ID-селектором та `!important` заблокований. [Показ](docs/checks/pre-commit.txt).
 - [Browserslist](docs/checks/browserslist.txt) містить сучасні браузери з підтримкою каскадних шарів.
-- W3C: опублікована сторінка — **0 помилок і 0 попереджень**. [Перевірити](https://validator.w3.org/nu/?doc=https%3A%2F%2Fhlavachuk.github.io%2Flanding-bose%2F).
+- W3C: опублікована сторінка — **0 помилок і 0 попереджень**.
 
 ![W3C Validator](docs/screenshots/w3c-validator.jpg)
 
 ### PageSpeed Insights
 
-[Відкрити звіт](https://pagespeed.web.dev/analysis/https-hlavachuk-github-io-landing-bose/r3hlyz9q6w?form_factor=mobile)
 
 | Режим   | Performance | Accessibility | Best Practices | SEO |
 | ------- | ----------- | ------------- | -------------- | --- |
