@@ -1,0 +1,15 @@
+@layer components {
+  .contact-form {
+    & .field__label {
+      width: auto;
+      height: auto;
+    }
+
+    display: grid;
+    gap: 16px;
+
+    &__button {
+      margin-top: 16px;
+    }
+  }
+}

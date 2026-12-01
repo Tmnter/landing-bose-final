@@ -1,0 +1,36 @@
+@use '../abstracts/tokens' as t;
+@use '../abstracts/mixins' as *;
+
+@layer components {
+  .page {
+    &:has(.menu:target) .hero,
+    &:has(.menu:target) .page__main,
+    &:has(.menu:target) .page__footer {
+      visibility: hidden;
+    }
+
+    &__section {
+      margin-top: t.$section-gap-mobile;
+
+      @include mq(tablet) {
+        margin-top: t.$section-gap;
+      }
+    }
+
+    &__recommended {
+      margin-top: 64px;
+
+      @include mq(tablet) {
+        margin-top: t.$section-gap;
+      }
+    }
+
+    &__footer {
+      margin-top: t.$section-gap-mobile;
+
+      @include mq(tablet) {
+        margin-top: t.$section-gap;
+      }
+    }
+  }
+}

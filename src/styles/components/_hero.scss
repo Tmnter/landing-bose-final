@@ -1,0 +1,78 @@
+@use '../abstracts/tokens' as t;
+@use '../abstracts/mixins' as *;
+
+@layer components {
+  .hero {
+    height: 568px;
+    position: relative;
+    overflow: hidden;
+
+    @include mq(tablet) {
+      height: 992px;
+    }
+
+    @include mq(desktop) {
+      height: 720px;
+    }
+
+    &__picture {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+    }
+
+    &__image-picture {
+      display: block;
+      height: 100%;
+    }
+
+    &__image {
+      @include cover-image;
+
+      object-position: center;
+
+      @include mq(tablet) {
+        object-position: center;
+      }
+
+      @include mq(desktop) {
+        object-position: center;
+      }
+    }
+
+    &__content {
+      position: absolute;
+      inset-inline: 0;
+      bottom: 40px;
+
+      @include mq(tablet) {
+        bottom: 64px;
+      }
+    }
+
+    &__wave {
+      width: 48px;
+      height: 58px;
+      margin-bottom: 16px;
+
+      @include mq(tablet) {
+        width: 63px;
+        height: 76px;
+        margin-bottom: 40px;
+      }
+
+      @include mq(desktop) {
+        margin-bottom: 32px;
+      }
+    }
+
+    &__title {
+      @include responsive-title {
+        line-height: 1;
+        font-weight: 800;
+        font-style: italic;
+        letter-spacing: t.$title-tracking;
+      }
+    }
+  }
+}

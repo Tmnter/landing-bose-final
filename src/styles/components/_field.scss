@@ -1,0 +1,46 @@
+@use '../abstracts/tokens' as t;
+
+@layer components {
+  .field {
+    &__input {
+      display: block;
+      width: 100%;
+      height: t.$control-height;
+      padding: 14px 16px;
+      border: 1px solid transparent;
+      border-radius: t.$control-radius;
+      color: var(--color-ink);
+      background: var(--color-field);
+      font-size: 14px;
+      line-height: 20px;
+
+      &::placeholder {
+        color: t.$placeholder;
+        opacity: 1;
+      }
+
+      &:hover {
+        border-color: t.$field-border-hover;
+      }
+
+      &:focus-visible {
+        outline: none;
+        border-color: var(--color-ink);
+      }
+
+      &:not(:placeholder-shown) {
+        color: var(--color-ink);
+      }
+
+      &:user-invalid {
+        border-color: t.$invalid;
+      }
+
+      &--message {
+        height: 148px;
+        border-radius: t.$textarea-radius;
+        resize: vertical;
+      }
+    }
+  }
+}

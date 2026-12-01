@@ -1,0 +1,27 @@
+@use '../abstracts/mixins' as *;
+
+@layer components {
+  .footer {
+    height: 200px;
+    overflow: hidden;
+
+    @include mq(tablet) {
+      height: 400px;
+    }
+
+    @include mq(desktop) {
+      height: 460px;
+    }
+
+    &__image-picture {
+      display: block;
+      height: 100%;
+    }
+
+    &__image {
+      @include cover-image;
+
+      object-position: center;
+    }
+  }
+}
