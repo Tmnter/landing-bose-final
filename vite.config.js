@@ -3,7 +3,7 @@ import pug from '@vituum/vite-plugin-pug';
 import path from 'path';
 
 export default ({ command }) => ({
-  base: command === 'build' ? '/landing-bose/' : '/',
+  base: command === 'build' ? '/landing-bose-final/' : '/',
 
   plugins: [
     vituum({
