@@ -109,7 +109,6 @@ BEM: `block`, `block__element`, `block--modifier`. Відступи між бл�
 
 ### PageSpeed Insights
 
-
 | Режим   | Performance | Accessibility | Best Practices | SEO |
 | ------- | ----------- | ------------- | -------------- | --- |
 | Mobile  | 100         | 96            | 100            | 100 |
