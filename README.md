@@ -117,9 +117,17 @@ BEM: `block`, `block__element`, `block--modifier`. Відступи між бл�
 
 96 за доступність пов’язано з контрастом світлих підписів контактів у макеті. Усі чотири показники перебувають у зеленій зоні.
 
-![PageSpeed Mobile](docs/screenshots/pagespeed-mobile.jpg)
+![PageSpeed Mobile1](docs/screenshots/photoM1.jpg)
+![PageSpeed Mobile2](docs/screenshots/photoM2.jpg)
+![PageSpeed Mobile3](docs/screenshots/photoM3.jpg)
+![PageSpeed Mobile4](docs/screenshots/photoM4.jpg)
+![PageSpeed Mobile5](docs/screenshots/photoM5.jpg)
 
-![PageSpeed Desktop](docs/screenshots/pagespeed-desktop.jpg)
+![PageSpeed Desktop1](docs/screenshots/photoD1.jpg)
+![PageSpeed Desktop2](docs/screenshots/photoD2.jpg)
+![PageSpeed Desktop3](docs/screenshots/photoD3.jpg)
+![PageSpeed Desktop4](docs/screenshots/photoD4.jpg)
+![PageSpeed Desktop5](docs/screenshots/photoD5.jpg)
 
 ## Завдання 7. Публікація
 
